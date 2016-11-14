@@ -1,5 +1,15 @@
+______________________________________________________________________________________________________________________
 WEEK 4:
 
+git config --global user.name "your github login account"
+
+git config --global user.email your@github.email.address
+
+git config --global http.proxy http://proxy.mde.tw:3128
+
+git config --global https.proxy http://proxy.mde.tw:3128
+
+cadpb
 from browser import window
 content = open("2016fallcadpb_groups.txt").read()
 #print(content)
@@ -19,7 +29,7 @@ for line in result:
 window.open().document.write(data)
 
 
-
+______________________________________________________________________________________________________________________
 
 
 錄影工具:
